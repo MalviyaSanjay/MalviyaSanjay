@@ -70,7 +70,7 @@ Projects will be added here as they are completed.
 
 ## 📫 Connect With Me
 
-- GitHub: [MalviyaSanjay](https://github.com/MalviyaSanjay)
+- GitHub: [Sanjay Malviya](https://github.com/MalviyaSanjay)
 - LinkedIn: [Sanjay Malviya](www.linkedin.com/in/malviyasanjay)
 
 ---
