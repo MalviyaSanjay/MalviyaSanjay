@@ -70,8 +70,8 @@ Projects will be added here as they are completed.
 
 ## 📫 Connect With Me
 
-- GitHub: [Your GitHub Profile](https://github.com/YOUR-USERNAME)
-- LinkedIn: [Your LinkedIn Profile](YOUR-LINKEDIN-URL)
+- GitHub: [MalviyaSanjay](https://github.com/MalviyaSanjay)
+- LinkedIn: [Your LinkedIn Profile]()
 
 ---
 
