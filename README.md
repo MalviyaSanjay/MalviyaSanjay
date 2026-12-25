@@ -71,7 +71,7 @@ Projects will be added here as they are completed.
 ## 📫 Connect With Me
 
 - GitHub: [MalviyaSanjay](https://github.com/MalviyaSanjay)
-- LinkedIn: [Your LinkedIn Profile]()
+- LinkedIn: [Sanjay Malviya](www.linkedin.com/in/malviyasanjay)
 
 ---
 
